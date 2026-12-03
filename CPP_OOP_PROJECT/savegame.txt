@@ -1,0 +1,17 @@
+20 20
+Fox 5 16 3 6
+Wolf 3 5 9 6
+Wolf 8 2 9 6
+Wolf 7 13 9 6
+Human 14 10 5 6 4 9
+Antelope 3 3 4 6
+Sheep 14 4 4 6
+Grass 0 0 0 6
+Grass 10 15 0 6
+Guarana 10 5 0 6
+Belladonna 2 10 99 6
+Sosnowskys hogweed 15 15 10 6
+Belladonna 1 9 99 5
+Grass 0 1 0 3
+Guarana 9 4 0 3
+Belladonna 1 10 99 0
